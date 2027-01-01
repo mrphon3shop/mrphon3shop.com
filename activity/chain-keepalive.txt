@@ -1,1 +1,1 @@
-chain alive 2026-12-31
+chain alive 2027-01-01
